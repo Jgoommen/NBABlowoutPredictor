@@ -97,9 +97,9 @@ def blowout_probability(predicted_diff, residual_std, threshold=BLOWOUT_THRESHOL
 
 
 def recommendation(blowout_prob):
-    if blowout_prob < 0.25:
+    if blowout_prob < 0.34:
         return "Worth attending -- this projects as a competitive game."
-    elif blowout_prob < 0.40:
+    elif blowout_prob < 0.41:
         return "Toss-up -- could go either way, reasonable watch."
     else:
         return "Likely a blowout -- may not be worth attending live."
