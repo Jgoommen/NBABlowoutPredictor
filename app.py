@@ -53,9 +53,9 @@ if st.button("Calculate Matchup", type="primary"):
     m2.metric("Predicted Point Diff", f"{result['predicted_point_diff']:+.1f}")
     m3.metric("Blowout Probability", f"{result['blowout_probability']:.1%}")
 
-    if result["blowout_probability"] < 0.30:
+    if result["blowout_probability"] < 0.25:
         st.success(result["recommendation"])
-    elif result["blowout_probability"] < 0.50:
+    elif result["blowout_probability"] < 0.40:
         st.warning(result["recommendation"])
     else:
         st.error(result["recommendation"])
